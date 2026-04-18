@@ -1,0 +1,49 @@
+--- TASK 1: Dynamic Array ---
+Appending 10 items...
+Appended 10: [10] (Size: 1, Capacity: 2)
+Appended 20: [10, 20] (Size: 2, Capacity: 2)
+Appended 30: [10, 20, 30] (Size: 3, Capacity: 4)
+Appended 40: [10, 20, 30, 40] (Size: 4, Capacity: 4)
+Appended 50: [10, 20, 30, 40, 50] (Size: 5, Capacity: 8)
+Appended 60: [10, 20, 30, 40, 50, 60] (Size: 6, Capacity: 8)
+Appended 70: [10, 20, 30, 40, 50, 60, 70] (Size: 7, Capacity: 8)
+Appended 80: [10, 20, 30, 40, 50, 60, 70, 80] (Size: 8, Capacity: 8)
+Appended 90: [10, 20, 30, 40, 50, 60, 70, 80, 90] (Size: 9, Capacity: 16)
+Appended 100: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] (Size: 10, Capacity: 16)
+
+Popping 3 items...
+Popped 100: [10, 20, 30, 40, 50, 60, 70, 80, 90] (Size: 9, Capacity: 16)
+Popped 90: [10, 20, 30, 40, 50, 60, 70, 80] (Size: 8, Capacity: 16)
+Popped 80: [10, 20, 30, 40, 50, 60, 70] (Size: 7, Capacity: 16)
+
+C:\Users\kevin\OneDrive\Desktop\ds_ass-2>python -u "c:\Users\kevin\OneDrive\Desktop\ds_ass-2\ldst_toolkit.py"
+--- TASK 1: Dynamic Array ---
+--> Resizing array from 2 to 4
+--> Resizing array from 4 to 8
+--> Resizing array from 8 to 16
+After 10 appends: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+After 3 pops: [10, 20, 30, 40, 50, 60, 70]
+
+--- TASK 2A: Singly Linked List ---
+After inserts: 1 -> 3 -> 5
+After deleting 3: 1 -> 5
+
+--- TASK 2B: Doubly Linked List ---
+Initial DLL: 10 <-> 20 <-> 40
+After inserting 30 after 20: 10 <-> 20 <-> 30 <-> 40
+After deleting index 1: 10 <-> 30 <-> 40
+After deleting last index: 10 <-> 30
+
+--- TASK 3A: Stack ---
+Stack Peek: 20
+Stack Pop: 20
+
+--- TASK 3B: Queue ---
+Queue Front: 100
+Queue Dequeue: 100
+
+--- TASK 4: Balanced Parentheses ---
+"([])" -> Balanced
+"([)]" -> Not balanced
+"(((" -> Not balanced
+"" (empty string) -> Balanced
